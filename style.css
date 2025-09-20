@@ -1,0 +1,128 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027 0%, #2c5364 50%, #00e6d3 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 1.2s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+main {
+    background: rgba(255, 255, 255, 0.13);
+    border-radius: 24px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    padding: 50px 40px;
+    max-width: 700px;
+    width: 100%;
+    animation: slideDown 1s;
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: #fff;
+    margin-bottom: 14px;
+    letter-spacing: 1px;
+    font-size: 2.5rem;
+    text-shadow: 1px 2px 12px #00000044;
+}
+
+p {
+    font-size: 1.25rem;
+    color: #e0f7fa;
+    margin-bottom: 36px;
+}
+
+.exercicios-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin-bottom: 36px;
+    width: 100%;
+    max-width: 520px;
+}
+
+.exercicio-box {
+    background: rgba(255,255,255,0.18);
+    border-radius: 18px;
+    box-shadow: 0 4px 18px #00e6d222, 0 0 0 0 #00e6d3;
+    padding: 24px 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.18s, box-shadow 0.18s, border 0.2s;
+    border: 2px solid transparent;
+}
+
+.exercicio-box:hover, .exercicio-box:focus-within {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 8px 32px #00e6d355, 0 0 0 4px #00e6d355;
+    border: 2px solid #00e6d3;
+}
+
+.exercicio-box button {
+    width: 100%;
+    font-size: 1.1rem;
+    padding: 16px 0;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #00e6d3 0%, #2c5364 100%);
+    color: #fff;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 12px #00000022;
+    outline: none;
+}
+
+.exercicio-box button:hover, .exercicio-box button:focus {
+    background: linear-gradient(90deg, #2c5364 0%, #00e6d3 100%);
+    transform: scale(1.04);
+    box-shadow: 0 4px 20px #00e6d355;
+}
+
+#resultado {
+    margin-top: 36px;
+    background: rgba(255,255,255,0.22);
+    color: #222;
+    font-size: 1.25rem;
+    padding: 24px 18px;
+    border-radius: 16px;
+    min-height: 48px;
+    box-shadow: 0 1px 10px #00000022;
+    white-space: pre-line;
+    word-break: break-word;
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    animation: fadeIn 1.2s;
+}
+
+@media (max-width: 700px) {
+    main {
+        padding: 20px 4vw;
+    }
+    .exercicios-grid {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+    }
+}
+
+
